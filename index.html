@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Anonang National High School | San Fabian, Pangasinan</title>
+  <meta name="description" content="Official website of Anonang National High School (School ID: 300274), located in Anonang, San Fabian, Pangasinan. Providing high-quality Junior High and Senior High School education since 1972.">
+  <meta name="keywords" content="Anonang National High School, ANHS, San Fabian, Pangasinan, DepEd Pangasinan II, Pangasinan High Schools, Anonang NHS, School ID 300274">
+  <meta name="author" content="Anonang National High School">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container"></div>
+
+  <!-- HEADER & NAVIGATION -->
+  <header class="header bg-glass" id="header">
+    <div class="container navbar">
+      <a href="#home" class="brand">
+        <img src="/src/assets/anhs-logo.jpg" alt="ANHS Logo" class="logo-img" id="nav-logo">
+        <div class="brand-info">
+          <span class="brand-title">Anonang NHS</span>
+          <span class="brand-subtitle">San Fabian, Pangasinan</span>
+        </div>
+      </a>
+      
+      <!-- Nav Menu Links -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#academics" class="nav-link">Academics</a></li>
+        <li><a href="#admissions" class="nav-link">Admissions</a></li>
+        <li><a href="#portal" class="nav-link">Student Portal</a></li>
+        <li><a href="#gallery" class="nav-link">Campus Life</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      
+      <!-- Actions (Theme Toggle & Mobile Menu) -->
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+          <!-- Moon icon loaded dynamically -->
+        </button>
+        <div class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Now Accepting Enrollments for SY 2026-2027</span>
+        </div>
+        <h1 class="hero-title">Home of the <span class="text-gradient">Achievers</span> & Leaders</h1>
+        <p class="hero-desc">
+          For over 50 years, Anonang National High School has been committed to providing holistic, values-based, and quality secondary education. We nurture our learners to unlock their full potential and contribute meaningfully to the community.
+        </p>
+        <div class="hero-btns">
+          <a href="#admissions" class="btn btn-primary">
+            Enroll Now
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </a>
+          <a href="#portal" class="btn btn-secondary">Student Portal</a>
+        </div>
+      </div>
+      
+      <!-- School Identity Badge Card -->
+      <div class="hero-visual">
+        <div class="hero-circle-bg"></div>
+        <div class="hero-card bg-glass">
+          <div class="hero-card-header">
+            <img src="/src/assets/deped-logo.jpg" alt="DepEd Seal" class="deped-seal">
+            <img src="/src/assets/division-logo.png" alt="Pangasinan II Seal" class="div-seal">
+          </div>
+          <img src="/src/assets/anhs-logo.jpg" alt="ANHS Shield" class="school-logo-large">
+          <div class="hero-card-meta">
+            <h3>Anonang NHS</h3>
+            <p>School ID: 300274</p>
+            <p style="font-size: 0.7rem; color: var(--gold); margin-top: 0.25rem;">Founded 1972</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK STATS BOARD -->
+  <section class="stats" id="stats">
+    <div class="container stats-grid">
+      <div class="stat-card">
+        <div class="stat-number" data-target="1200" data-suffix="+">0</div>
+        <div class="stat-label">Enrolled Learners</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" data-target="45" data-suffix="+">0</div>
+        <div class="stat-label">Faculty & Staff</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" data-target="24" data-suffix="">0</div>
+        <div class="stat-label">Classrooms & Labs</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" data-target="100" data-suffix="%">0</div>
+        <div class="stat-label">Promotion Rate</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About Our School</h2>
+      <p class="section-subtitle">A heritage of academic excellence, moral integrity, and community empowerment in San Fabian.</p>
+      
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-container">
+            <div class="about-placeholder">
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+              <h4 style="margin-top: 1rem; font-weight: 700;">Celebrating Decades of Excellence</h4>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.5rem;">Anonang, San Fabian, Pangasinan</p>
+            </div>
+          </div>
+          <div class="about-badge-absolute bg-glass">
+            <span class="num">1972</span>
+            <span class="lbl">Year Founded</span>
+          </div>
+        </div>
+        
+        <div class="about-content">
+          <h3>Nurturing Learners for Global Competence</h3>
+          <p class="about-desc">
+            Established in 1972, Anonang National High School has served as the academic cornerstone of Barangay Anonang and surrounding areas in San Fabian, Pangasinan. Under DepEd Pangasinan Division II, we cultivate an environment where critical thinking, technological integration, and civic responsibility are highly valued.
+          </p>
+          
+          <!-- VMGO Tabs -->
+          <div class="vmgo-tabs">
+            <button class="vmgo-tab active" data-tab="vision">Vision</button>
+            <button class="vmgo-tab" data-tab="mission">Mission</button>
+            <button class="vmgo-tab" data-tab="core">Core Values</button>
+          </div>
+          
+          <div class="vmgo-content" id="vmgo-text">
+            We dream of Filipinos who passionately love their country and whose values and competencies enable them to realize their full potential and contribute meaningfully to nation-building. As a learner-centered public institution, the Department of Education continuously improves itself to better serve its stakeholders.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACADEMICS SECTION -->
+  <section class="section" style="background-color: var(--bg-secondary);" id="academics">
+    <div class="container">
+      <h2 class="section-title">Academic Programs</h2>
+      <p class="section-subtitle">We offer robust, DepEd-aligned curricula for junior and senior high school students.</p>
+      
+      <div class="academics-grid">
+        <!-- Junior High School -->
+        <div class="academy-card bg-glass">
+          <div class="academy-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+          </div>
+          <h3>Junior High School (JHS)</h3>
+          <p>Grades 7 to 10 general curriculum designed to strengthen foundational knowledge, spark critical inquiry, and explore various vocational/interest options.</p>
+          <ul class="academy-features">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Science, Technology, and Math Core
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Technology & Livelihood Education (TLE)
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Active Sports, MAPEH & Arts Activities
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Supreme Secondary Learner Government (SSLG)
+            </li>
+          </ul>
+          <a href="#admissions" class="btn btn-secondary">Admission Info</a>
+        </div>
+        
+        <!-- Senior High School -->
+        <div class="academy-card bg-glass">
+          <div class="academy-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+          </div>
+          <h3>Senior High School (SHS)</h3>
+          <p>Grades 11 to 12 specialized tracks tailored to guide students toward college preparation (Academics) or direct employment and entrepreneurship (TVL).</p>
+          <h4 style="font-size: 1rem; font-weight: 700; margin-bottom: 0.75rem; color: var(--primary);">Available Strands & Specializations:</h4>
+          <ul class="academy-features">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <strong>Academic:</strong> General Academic Strand (GAS)
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <strong>Academic:</strong> Humanities & Social Sciences (HUMSS)
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <strong>TVL - ICT:</strong> Computer Systems Servicing (CSS)
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <strong>TVL - Agri-Fishery:</strong> Organic Agriculture Production
+            </li>
+          </ul>
+          <a href="#admissions" class="btn btn-secondary">Admission Info</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMISSIONS SECTION & SIMULATOR -->
+  <section class="section" id="admissions">
+    <div class="container">
+      <h2 class="section-title">Admissions & Enrolment</h2>
+      <p class="section-subtitle">Follow our simplified guided registration process to become a certified Anonang NHS Achiever.</p>
+      
+      <div class="admissions-grid">
+        <!-- Steps to Enroll -->
+        <div class="admission-steps">
+          <div class="step-item">
+            <div class="step-number">1</div>
+            <div class="step-details">
+              <h4>Prepare Document Requirements</h4>
+              <p>Gather all official documents listed in the requirements checklist. Ensure original copies and clear photocopies are compiled in a long brown folder.</p>
+            </div>
+          </div>
+          
+          <div class="step-item">
+            <div class="step-number">2</div>
+            <div class="step-details">
+              <h4>Fill Out Registrations</h4>
+              <p>Fill out the Basic Enrollment Form either online using the simulator on the right or personally at the ANHS Registrar's Office.</p>
+            </div>
+          </div>
+          
+          <div class="step-item">
+            <div class="step-number">3</div>
+            <div class="step-details">
+              <h4>Interview & Assessment</h4>
+              <p>Submit documents for evaluation. Students and parents will undergo a brief interview with the grade level coordinators for section assignment.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Requirements & Online Simulator -->
+        <div class="requirements-card bg-glass">
+          <h3>Enrollment Requirements</h3>
+          <ul class="req-list">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>SF9 / School Report Card:</strong> Original copy with passing grades and signed by the previous adviser.</span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>PSA Birth Certificate:</strong> Photocopy (bring original for verification).</span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>Good Moral Certificate:</strong> Issued by the previous school principal (for transferees).</span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>ID Pictures:</strong> 2 copies of 2x2 colored pictures with white background and name tag.</span>
+            </li>
+          </ul>
+          
+          <!-- Admission Simulator Link -->
+          <h4 style="margin-top: 2rem; margin-bottom: 1rem; font-weight: 800; font-size: 1.1rem;">Online Enrollment Simulator</h4>
+          <form id="admission-sim-form" class="simulator-form">
+            <div class="form-group full">
+              <label for="sim-name">Student Full Name</label>
+              <input type="text" id="sim-name" placeholder="e.g. Juan dela Cruz" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label for="sim-grade">Grade Level</label>
+              <select id="sim-grade" class="form-input">
+                <option value="Grade 7">Grade 7 (JHS)</option>
+                <option value="Grade 8">Grade 8 (JHS)</option>
+                <option value="Grade 9">Grade 9 (JHS)</option>
+                <option value="Grade 10">Grade 10 (JHS)</option>
+                <option value="Grade 11 - GAS">Grade 11 - GAS (SHS)</option>
+                <option value="Grade 11 - HUMSS">Grade 11 - HUMSS (SHS)</option>
+                <option value="Grade 11 - TVL">Grade 11 - TVL (SHS)</option>
+                <option value="Grade 12">Grade 12 (SHS)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="sim-phone">Parent's Contact No.</label>
+              <input type="tel" id="sim-phone" placeholder="e.g. 0917XXXXXXX" class="form-input" required>
+            </div>
+            <div class="form-group full">
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Enrollment</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE STUDENT PORTAL -->
+  <section class="section" style="background-color: var(--bg-secondary);" id="portal">
+    <div class="container">
+      <h2 class="section-title">Interactive School Portal</h2>
+      <p class="section-subtitle">Log in to view student grades, class schedules, or manage advisory sections.</p>
+      
+      <div class="portal-interactive bg-glass">
+        
+        <!-- LOGIN OVERLAY -->
+        <div class="portal-login-overlay" id="portal-auth">
+          <div class="login-form-card bg-glass">
+            <div class="login-header">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 0.5rem;"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><polyline points="17 11 19 13 23 9"></polyline></svg>
+              <h3>ANHS Portal Sign In</h3>
+              <p>Enter your credentials to access the portal dashboard.</p>
+            </div>
+            
+            <form id="portal-login-form">
+              <div class="form-group">
+                <label for="portal-lrn">LRN or Employee ID</label>
+                <input type="text" id="portal-lrn" class="form-input" placeholder="Enter LRN or ID" required>
+              </div>
+              <div class="form-group">
+                <label for="portal-password">Password</label>
+                <input type="password" id="portal-password" class="form-input" placeholder="••••••••" required>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Sign In</button>
+            </form>
+            
+            <div class="login-tips">
+              <strong>Demo Logins:</strong><br>
+              • <strong>Student:</strong> LRN = <code>300274123456</code> | Pass = <code>password</code><br>
+              • <strong>Teacher:</strong> ID = <code>1972001</code> | Pass = <code>password</code>
+            </div>
+          </div>
+        </div>
+        
+        <!-- DASHBOARD CONTAINER (Initially Hidden) -->
+        <div id="portal-dashboard" style="display: none; width: 100%; grid-column: span 2; display: grid; grid-template-columns: inherit;">
+          
+          <!-- Sidebar -->
+          <aside class="portal-sidebar">
+            <div class="portal-user-profile">
+              <div class="avatar-circle" id="user-avatar">JD</div>
+              <div class="user-meta">
+                <h4 id="user-name">Juan dela Cruz</h4>
+                <span id="user-role">Grade 10 - Rizal</span>
+              </div>
+            </div>
+            
+            <nav class="portal-nav">
+              <button class="portal-nav-btn active" data-pane="dashboard">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                Overview
+              </button>
+              <button class="portal-nav-btn" data-pane="grades">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                Report Card
+              </button>
+              <button class="portal-nav-btn" data-pane="schedule">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                Schedules
+              </button>
+              <button class="portal-nav-btn" data-pane="announcements">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                Announcements
+              </button>
+              <button class="portal-nav-btn logout-btn" id="portal-logout">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+                Sign Out
+              </button>
+            </nav>
+          </aside>
+          
+          <!-- Content Body -->
+          <main class="portal-content">
+            
+            <!-- Dashboard Overview -->
+            <div class="portal-pane active" id="pane-dashboard">
+              <h2 class="portal-pane-title" id="portal-greeting">Welcome to the Portal</h2>
+              <p style="margin-bottom: 2rem; color: var(--text-secondary);">Here is your school profile summaries. Use the left menu navigation to check detailed lists of academic grades, daily schedules, and department bulletins.</p>
+              
+              <div class="announcements-list">
+                <div class="announcement-card bg-glass">
+                  <div class="announcement-meta">
+                    <span>Admin Office</span>
+                    <span>June 08, 2026</span>
+                  </div>
+                  <h4>Brigada Eskwela 2026 Preparation</h4>
+                  <p>In preparation for the upcoming school year, we will be hosting Brigada Eskwela starting next week. All student leaders, parent volunteers, and community workers are invited to cooperate. Registration is open at the SSLG office.</p>
+                </div>
+                
+                <div class="announcement-card bg-glass" style="border-left-color: var(--gold);">
+                  <div class="announcement-meta">
+                    <span>ICT Department</span>
+                    <span>June 02, 2026</span>
+                  </div>
+                  <h4>Tech4ED Laboratory Upgrades</h4>
+                  <p>Our school Tech4ED digital center has successfully received brand-new computer monitors and high-speed fiber internet connections. Students are allowed to schedule research slots through their ICT advisers.</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Grades Card (Dynamic) -->
+            <div class="portal-pane" id="pane-grades"></div>
+            
+            <!-- Schedule Pane (Dynamic) -->
+            <div class="portal-pane" id="pane-schedule"></div>
+            
+            <!-- Announcements Pane -->
+            <div class="portal-pane" id="pane-announcements">
+              <h3 class="portal-pane-title">School Bulletins</h3>
+              <div class="announcements-list">
+                <div class="announcement-card bg-glass">
+                  <div class="announcement-meta">
+                    <span>Registrar Office</span>
+                    <span>June 08, 2026</span>
+                  </div>
+                  <h4>Distribution of SF9 (Report Cards)</h4>
+                  <p>Distribution of fourth quarter report cards will start on Friday. Parents must attend the section assembly to personally retrieve documents and sign clearance forms.</p>
+                </div>
+                
+                <div class="announcement-card bg-glass">
+                  <div class="announcement-meta">
+                    <span>Sports Committee</span>
+                    <span>May 25, 2026</span>
+                  </div>
+                  <h4>Intramural Meet Highlights</h4>
+                  <p>Congratulations to the Red Phoenix for winning the overall championship trophy in the 2026 Sports Intramurals! Good job to all student-athletes who competed.</p>
+                </div>
+              </div>
+            </div>
+            
+          </main>
+          
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- CAMPUS LIFE GALLERY -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <h2 class="section-title">Campus Life</h2>
+      <p class="section-subtitle">Catch glimpses of the vibrant student experiences, assemblies, and facilities at Anonang NHS.</p>
+      
+      <!-- Filter Controls -->
+      <div class="gallery-filter">
+        <button class="filter-btn active" data-filter="all">All Photos</button>
+        <button class="filter-btn" data-filter="events">Activities & Events</button>
+        <button class="filter-btn" data-filter="tech4ed">Tech4ED Lab</button>
+        <button class="filter-btn" data-filter="academics">Classrooms</button>
+      </div>
+      
+      <!-- Photo Items -->
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="events">
+          <div class="gallery-item-content">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="gallery-item-icon"><polygon points="12 2 2 7 12 12 22 7 12 2z"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+            <h4 class="gallery-item-title">Moving-Up Ceremony</h4>
+            <span class="gallery-item-tag">Events</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item" data-category="tech4ed">
+          <div class="gallery-item-content">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="gallery-item-icon"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            <h4 class="gallery-item-title">Tech4ED Computer Lab</h4>
+            <span class="gallery-item-tag">Tech4ED</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item" data-category="academics">
+          <div class="gallery-item-content">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="gallery-item-icon"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            <h4 class="gallery-item-title">Science Lab Session</h4>
+            <span class="gallery-item-tag">Classrooms</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item" data-category="events">
+          <div class="gallery-item-content">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="gallery-item-icon"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+            <h4 class="gallery-item-title">SSLG Campaign Assemblies</h4>
+            <span class="gallery-item-tag">Events</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item" data-category="tech4ed">
+          <div class="gallery-item-content">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="gallery-item-icon"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <h4 class="gallery-item-title">ICT Integration Seminar</h4>
+            <span class="gallery-item-tag">Tech4ED</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item" data-category="academics">
+          <div class="gallery-item-content">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="gallery-item-icon"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+            <h4 class="gallery-item-title">New Senior High Building</h4>
+            <span class="gallery-item-tag">Classrooms</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT US SECTION -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="section-subtitle">Have questions or want to schedule a visit? Drop us a line below.</p>
+      
+      <div class="contact-grid">
+        <!-- Contact Cards -->
+        <div class="contact-info-cards">
+          
+          <div class="contact-card bg-glass">
+            <div class="contact-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <div class="contact-card-details">
+              <h4>School Location</h4>
+              <p>Barangay Anonang, San Fabian, Pangasinan, Philippines 2433</p>
+            </div>
+          </div>
+          
+          <div class="contact-card bg-glass">
+            <div class="contact-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <div class="contact-card-details">
+              <h4>Official DepEd Email</h4>
+              <p>300274.anhs@deped.gov.ph</p>
+            </div>
+          </div>
+          
+          <div class="contact-card bg-glass">
+            <div class="contact-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </div>
+            <div class="contact-card-details">
+              <h4>Contact Number</h4>
+              <p>+63 912 345 6789 (Registrar)</p>
+            </div>
+          </div>
+          
+        </div>
+        
+        <!-- Contact Form -->
+        <div class="contact-form-card bg-glass">
+          <h3>Send Us a Message</h3>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="c-name">Full Name</label>
+              <input type="text" id="c-name" class="form-input" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <label for="c-email">Email Address</label>
+              <input type="email" id="c-email" class="form-input" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="c-message">Message</label>
+              <textarea id="c-message" class="form-input textarea-input" placeholder="How can we help you?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP PLACEHOLDER SECTION -->
+  <section class="map-section">
+    <div class="map-wrapper">
+      <div class="map-placeholder">
+        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 0.5rem;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        <h4>Anonang National High School Location</h4>
+        <p class="map-details">Purok 4, Anonang, San Fabian, Pangasinan. Near the Cabaruan Barangay Hall boundary.</p>
+        <a href="https://maps.google.com/?q=Anonang+National+High+School+San+Fabian+Pangasinan" target="_blank" class="btn btn-secondary" style="margin-top: 1rem; font-size: 0.8rem; padding: 0.5rem 1rem;">Open in Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-logo-group">
+          <img src="/src/assets/anhs-logo.jpg" alt="ANHS Logo" class="footer-logo">
+          <h3>Anonang NHS</h3>
+        </div>
+        <p>Providing quality primary secondary training and holistic development opportunities to the youths of San Fabian since 1972.</p>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#portal">Student Portal Login</a></li>
+          <li><a href="https://deped.gov.ph" target="_blank">DepEd National Portal</a></li>
+          <li><a href="#contact">Support Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Anonang National High School. All rights reserved.</p>
+      <p>School ID: 300274 | DepEd Pangasinan Division II</p>
+    </div>
+  </footer>
+
+  <!-- JS Entry Script -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
