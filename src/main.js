@@ -9,6 +9,9 @@ document.addEventListener('DOMContentLoaded', () => {
   initMockPortal();
   initContactForm();
   initVmgoTabs();
+  initScrollToTop();
+  initScrollSpy();
+  initScrollReveal();
 });
 
 /* ==========================================================================
@@ -525,6 +528,82 @@ function initContactForm() {
       submitBtn.textContent = 'Send Message';
     }, 1200);
   });
+}
+
+/* ==========================================================================
+   Scroll To Top Button
+   ========================================================================== */
+function initScrollToTop() {
+  const btn = document.getElementById('scroll-top-btn');
+  if (!btn) return;
+
+  window.addEventListener('scroll', () => {
+    btn.classList.toggle('visible', window.scrollY > 400);
+  }, { passive: true });
+
+  btn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
+/* ==========================================================================
+   Active Nav Link on Scroll (Scroll Spy)
+   ========================================================================== */
+function initScrollSpy() {
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+  if (!sections.length || !navLinks.length) return;
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.getAttribute('id');
+        navLinks.forEach(link => {
+          link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+        });
+      }
+    });
+  }, { threshold: 0.25, rootMargin: '-80px 0px -55% 0px' });
+
+  sections.forEach(s => observer.observe(s));
+}
+
+/* ==========================================================================
+   Scroll Reveal Animations
+   ========================================================================== */
+function initScrollReveal() {
+  const selectors = [
+    '.stat-card',
+    '.about-grid',
+    '.academy-card',
+    '.step-item',
+    '.requirements-card',
+    '.gallery-item',
+    '.principal-grid',
+    '.achievement-card',
+    '.news-card',
+    '.cal-item',
+    '.contact-card',
+    '.contact-form-card',
+  ];
+
+  selectors.forEach(selector => {
+    document.querySelectorAll(selector).forEach((el, i) => {
+      el.classList.add('reveal');
+      el.style.transitionDelay = `${i * 0.07}s`;
+    });
+  });
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('revealed');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 }
 
 /* ==========================================================================
